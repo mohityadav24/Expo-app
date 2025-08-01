@@ -37,6 +37,13 @@
     ],
     "experiments": {
       "typedRoutes": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "281ce1ba-e52b-4265-a232-008fc21fdd58"
+      }
+    },
+    "owner": "mohit_yadav"
   }
 }
